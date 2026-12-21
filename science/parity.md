@@ -35,7 +35,7 @@ At $`a=0`$ the square is $`m^2\gt m`$, so some choice has $`|u|\lt\sqrt m`$. A f
 m\le 2M,\quad m\le (2M+2-m)^2.
 ```
 
-The strict discrepancy bound includes equality in the second test. The rule gives $`m_1=2`$ and $`m_2=4`$. We improve six steps to retain the desired fraction at all later depths.
+This is the recurrence of [Ambainis and Gottesman, Eqs. (14)–(17)](https://arxiv.org/pdf/quant-ph/0310097#page=9), written as an integer test. The strict discrepancy bound includes equality in the second test. The rule gives $`m_1=2`$ and $`m_2=4`$. We improve six steps to retain the desired fraction at all later depths.
 
 ## Six sharper splits
 
