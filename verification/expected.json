@@ -1,0 +1,50 @@
+{
+  "distance": [
+    {
+      "achieving_scaled_tail": "0.00916927604",
+      "excluded_scaled_tail": "0.01253547519",
+      "links": 1,
+      "lower_pairs": 106,
+      "upper_pairs": 107
+    },
+    {
+      "achieving_scaled_tail": "0.005943900088",
+      "excluded_scaled_tail": "0.01047616965",
+      "links": 1000000,
+      "lower_pairs": 64,
+      "upper_pairs": 65
+    }
+  ],
+  "final_pair": {
+    "critical_pairs": 1,
+    "exclude_one_scaled_tail": "5.134444152e+17",
+    "exclude_two_scaled_tail": "867.334487",
+    "longer_chain_pairs": 0,
+    "majority_error_bound": "0.05597904884"
+  },
+  "parity": {
+    "bad_split_minima": {
+      "15": 7,
+      "171": 12,
+      "27": 4,
+      "627": 24,
+      "8": 1,
+      "91": 4
+    },
+    "size_at_depth_16": 36943,
+    "tail_density_lower_bound": "113994011/204800000"
+  },
+  "prefixes": {
+    "cut_at_least_target": 70,
+    "law_count": 15,
+    "strict_transfer": 66,
+    "trials": 900
+  },
+  "two_links": {
+    "fractional_list_mass": "749/800",
+    "left_query_sequences": 3,
+    "rounded_list_mass": "960351/1000000",
+    "three_pair_cut_bound": "462607/500000",
+    "two_pair_overlap": "30137/31250"
+  }
+}

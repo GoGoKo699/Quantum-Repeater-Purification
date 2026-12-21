@@ -1,0 +1,20 @@
+# Quantum repeater purification
+
+> The loss from independent link purification followed by swapping is at most two end-to-end pairs at joint overlap at least 50%, and at most one at 90% or above. The comparison allows unlimited local operations and classical communication, with known independent blocks of phase errors and ideal processing.
+
+## Read by question
+
+- [Overview](README.md) gives the central comparison and a million-link example.
+- [Model and theorem](science/model.md) defines the resource, joint overlap, fixed output, general and separate protocols. Independence is across links only.
+- [Converse](science/converse.md) proves the rank-conditioned cut and the conversion to simultaneous fixed lists without reducing the target fidelity.
+- [Parity](science/parity.md) derives the adaptive decision tree using integer recurrences and polynomial certificates.
+- [Purification](science/purification.md) implements parity queries with a bilateral circuit, proves the finite bound, and explains the roles of independence and phase noise.
+- [Distance](science/distance.md) gives the binomial quantile, growth law, finite corrections, reliability and final-pair argument. The critical one-pair conclusion uses bounded deviations of log length from the critical linear term.
+- [Related work](references/RELATED_WORK.md) and [sources](references/references.bib) compare prior capacity theorems and purification methods.
+
+## Learning and verification
+
+- [Nielsen and Chuang bridge](learning/SOURCE_BRIDGE.md) translates Bell labels and syndromes. Follow [milestones](learning/MILESTONES.md) for the full argument.
+- [Reproduction](verification/README.md) explains the checks in [run_all.py](verification/run_all.py) and [expected results](verification/expected.json).
+
+The loss bounds are sufficient. They do not establish sharp constants, efficient decoding, wall-clock throughput or performance with general Pauli errors. Count all trials and compare the entire output register at the same fidelity.
