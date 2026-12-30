@@ -18,3 +18,9 @@
 - [Reproduction](verification/README.md) explains the checks in [run_all.py](verification/run_all.py) and [expected results](verification/expected.json).
 
 The loss bounds are sufficient. They do not establish sharp constants, efficient decoding, wall-clock throughput or performance with general Pauli errors. Count all trials and compare the entire output register at the same fidelity.
+
+## What if the links also lose pairs?
+
+[Result, assumptions and limitations](science/outages.md) · [Worked question](learning/SOURCE_BRIDGE.md) · [Finite check](verification/check_outages.py)
+
+List all phase words for a five-pair link that loses two pairs. After replacing each erasure by a fair phase, how many entries tie at each likelihood? Compare averaging list masses with substituting the typical survivor count.

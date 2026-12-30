@@ -41,3 +41,9 @@ Imagine a distribution with weights one half, one quarter and one quarter on thr
 On a long chain the largest such uncertainty can appear in a different location on each draw. The [cut argument](../science/converse.md) bounds a fixed protocol for every draw and then averages. Its second step turns that average into **fixed** lists the stations can really use. The [distance law](../science/distance.md) computes how long such lists have to be for independent flips.
 
 Follow the [30 milestones](MILESTONES.md) for the complete sequence or go directly to the [two-link check](../verification/README.md#from-a-cut-to-a-list) for an example with unequal block sizes.
+
+## What if the links also lose pairs?
+
+List all phase words for a five-pair link that loses two pairs. After replacing each erasure by a fair phase, how many entries tie at each likelihood? Compare averaging list masses with substituting the typical survivor count.
+
+[Work through the argument](../science/outages.md) · [Check a finite case](../verification/check_outages.py)
