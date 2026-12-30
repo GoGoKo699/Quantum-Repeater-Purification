@@ -35,6 +35,10 @@ On each link the stations list the most probable phase errors. They spend a pair
 
 The hard part is proving that short enough lists work simultaneously across the chain. A single cut through a fixed link misses the accumulation of error. Decomposing each link into random uniform lists lets the proof choose a different cut for each realization. The resulting bound guarantees fixed local lists at the original fidelity threshold.
 
+## What if the links also lose pairs?
+
+A missing pair and a phase error can jointly make a link fail even when neither type of fluctuation would suffice by itself. For exponentially many links the exact positive-yield distance exponent is $`-\ln(1-\eta+2\eta\sqrt{p(1-p)})`$, with survival $`\eta`$ and conditional phase-flip probability $`p`$. [Proof and example](science/outages.md)
+
 ## Reading routes
 
 * [Model and theorem](science/model.md) → [network converse](science/converse.md) → [parity queries](science/parity.md) → [physical protocol](science/purification.md).
